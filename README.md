@@ -3,9 +3,10 @@
 Compare phones side by side: 2 or 3 mobiles, real specs, images, prices by storage, and real expert reviews.
 
 ## Homepage keyword
-- Primary: **Phone Comparison** (27,100/mo, KD 59%)
-- Early target: **Compare Phones** (4,400/mo, KD 21% Easy)
-- "Mobile comparison" is only 590/mo — it is a supporting keyword, not the homepage primary.
+- Primary: **Compare Phones** (4,400/mo, KD 21% Easy — fresh Semrush 19 Nov 2026)
+- Head term: **Phone Comparison** (27,100/mo, KD 59%)
+- Supporting: **Cell Phone Comparison** (1,600/mo, KD 10%), **Mobile Phone Comparison** (720/mo, KD 18%)
+- "Mobile comparison" is only 590/mo — a supporting keyword, not the homepage primary.
 
 ## Vs pages (high-volume brand keywords)
 - iPhone vs Samsung — 40,500/mo, KD 26%

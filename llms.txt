@@ -1,8 +1,12 @@
 # Phone Comparison
 
-> Compare phones side by side: real specs, prices by storage and linked expert reviews for 40 phones from 12 brands.
+> Compare phones side by side: real specs, prices by storage and linked expert reviews for 50 phones from 12 brands.
 
 - [Phone Comparison](https://mobile-comparison-three.vercel.app/): homepage, compare 2 or 3 phones
 - [All brands](https://mobile-comparison-three.vercel.app/brands/)
 - [iPhone vs Samsung](https://mobile-comparison-three.vercel.app/compare/iphone-vs-samsung.html)
 - [iPhone vs Android](https://mobile-comparison-three.vercel.app/compare/iphone-vs-android.html)
+- [Smartphone Buyer's Guide](https://mobile-comparison-three.vercel.app/buyers-guide.html)
+- [The Phone Cheatsheet](https://mobile-comparison-three.vercel.app/phone-cheatsheet.html)
+- [Phone Chargers Explained](https://mobile-comparison-three.vercel.app/phone-chargers-explained.html)
+- [Mobile Chipsets](https://mobile-comparison-three.vercel.app/mobile-chipsets.html)
