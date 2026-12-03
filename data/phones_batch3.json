@@ -1,0 +1,1566 @@
+{
+  "meta": {
+    "generated": "2026-12-02",
+    "source": "GSMArena spec pages (gsmarena.com) fetched 2 Dec 2026 (Batch 3: 20 new phones) + web-search-verified US launch prices",
+    "phones_count": 20,
+    "batch": 3,
+    "price_policy": "prices[] holds US launch/list prices per storage tier ONLY where verified by web search on 2 Dec 2026 (see price_source_url per phone). Empty prices[] means unverified — never invent a price. gsmarena_price_listed is GSMArena's current retail snapshot on the spec page, NOT a launch price.",
+    "review_policy": "review.summary is the opening 1-2 sentences of the linked GSMArena review, copied from that review page. review: null means GSMArena has no expert review for that phone. No star rating or score is invented."
+  },
+  "phones": [
+    {
+      "id": "apple_iphone_13-11103",
+      "slug": "apple_iphone_13-11103",
+      "brand": "Apple",
+      "name": "Apple iPhone 13",
+      "release": {
+        "announced": "2021, September 14",
+        "released": "Available. Released 2021, September 24",
+        "release_year": 2021,
+        "release_month": "September"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-13.jpg",
+      "display": {
+        "size_inches": 6.1,
+        "size_raw": "6.1 inches, 90.2 cm2 (~86.0% screen-to-body ratio)",
+        "type": "Super Retina XDR OLED, HDR10, Dolby Vision, 800 nits (HBM), 1200 nits (peak)",
+        "refresh_rate_hz": null,
+        "resolution": "1170 x 2532 pixels, 19.5:9 ratio (~460 ppi density)",
+        "protection": "Ceramic Shield glass"
+      },
+      "chipset": "Apple A15 Bionic (5 nm)",
+      "cpu": "Hexa-core (2x3.23 GHz Avalanche + 4x1.82 GHz Blizzard)",
+      "gpu": "Apple GPU (4-core graphics)",
+      "os": "iOS 15, upgradable to iOS 27.2",
+      "ram_options_gb": [
+        4
+      ],
+      "storage_options_gb": [
+        128,
+        256,
+        512
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 4
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 4
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 4
+        }
+      ],
+      "memory_raw": "128GB 4GB RAM, 256GB 4GB RAM, 512GB 4GB RAM",
+      "battery_mah": 3240,
+      "battery_raw": "Li-Ion 3240 mAh (12.41 Wh)",
+      "charging": "Wired, PD2.0, 50% in 30 min 15W wireless (MagSafe) 15W wireless (Qi2) - requires iOS 17.2 update",
+      "main_camera": "12 MP, f/1.6, 26mm (wide), 1/1.9\", 1.7µm, dual pixel PDAF, sensor-shift OIS 12 MP, f/2.4, 120˚, 13mm (ultrawide), 1/3.4\", 1.0µm",
+      "main_camera_setup": "Dual",
+      "selfie_camera": "12 MP, f/2.2, 23mm (wide), 1/3.6\", 1.0µm SL 3D, (depth/biometrics sensor)",
+      "weight_g": 174,
+      "weight_raw": "174 g (6.14 oz)",
+      "dimensions": "146.7 x 71.5 x 7.7 mm (5.78 x 2.81 x 0.30 in)",
+      "prices": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 4,
+          "price_usd": 799
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 4,
+          "price_usd": 899
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 4,
+          "price_usd": 1099
+        }
+      ],
+      "prices_note": "US launch prices (Sep 2021): $799 (128GB), $899 (256GB), $1,099 (512GB).",
+      "price_source_url": "https://swappa.com/blog/how-much-does-an-iphone-13-cost/",
+      "gsmarena_price_listed": "$ 249.99 / £ 239.00 / € 273.95",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/apple_iphone_13-review-2325.php",
+        "summary": "One small reduction of the notch, one giant leap for the iPhone! That's the best description for the most minor iPhone upgrade yet - the Apple iPhone 13."
+      },
+      "specs_source_url": "https://www.gsmarena.com/apple_iphone_13-11103.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "apple_iphone_14_pro-11860",
+      "slug": "apple_iphone_14_pro-11860",
+      "brand": "Apple",
+      "name": "Apple iPhone 14 Pro",
+      "release": {
+        "announced": "2022, September 07",
+        "released": "Available. Released 2022, September 16",
+        "release_year": 2022,
+        "release_month": "September"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-14-pro.jpg",
+      "display": {
+        "size_inches": 6.1,
+        "size_raw": "6.1 inches, 91.7 cm2 (~87.0% screen-to-body ratio)",
+        "type": "LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (HBM)",
+        "refresh_rate_hz": 120,
+        "resolution": "1179 x 2556 pixels, 19.5:9 ratio (~460 ppi density)",
+        "protection": "Ceramic Shield glass"
+      },
+      "chipset": "Apple A16 Bionic (4 nm)",
+      "cpu": "Hexa-core (2x3.46 GHz Everest + 4x2.02 GHz Sawtooth)",
+      "gpu": "Apple GPU (5-core graphics)",
+      "os": "iOS 16, upgradable to iOS 27.2",
+      "ram_options_gb": [
+        6
+      ],
+      "storage_options_gb": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 6
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 6
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 6
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 6
+        }
+      ],
+      "memory_raw": "128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM, 1TB 6GB RAM",
+      "battery_mah": 3200,
+      "battery_raw": "Li-Ion 3200 mAh (12.38 Wh)",
+      "charging": "Wired, PD2.0, 50% in 30 min 15W wireless (MagSafe) 15W wireless (Qi2) - requires iOS 17.2 update",
+      "main_camera": "48 MP, f/1.8, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS 12 MP, f/2.8, 77mm (telephoto), 1/3.5\", 1.0µm, PDAF, OIS, 3x optical zoom 12 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\", 1.4µm, dual pixel PDAF TOF 3D LiDAR scanner (depth)",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "12 MP, f/1.9, 23mm (wide), 1/3.6\", 1.0µm, PDAF, OIS SL 3D, (depth/biometrics sensor)",
+      "weight_g": 206,
+      "weight_raw": "206 g (7.27 oz)",
+      "dimensions": "147.5 x 71.5 x 7.9 mm (5.81 x 2.81 x 0.31 in)",
+      "prices": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 6,
+          "price_usd": 999
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 6,
+          "price_usd": 1099
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 6,
+          "price_usd": 1299
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 6,
+          "price_usd": 1499
+        }
+      ],
+      "prices_note": "US launch prices (Sep 2022): $999 (128GB), $1,099 (256GB), $1,299 (512GB), $1,499 (1TB).",
+      "price_source_url": "https://www.laptopmag.com/features/iphone-14-vs-iphone-14-pro",
+      "gsmarena_price_listed": "$ 367.24 / £ 359.95 / € 455.00",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/apple_iphone_14_pro-review-2480.php",
+        "summary": "An improved display. Better cameras. A faster chip. This is the new iPhone."
+      },
+      "specs_source_url": "https://www.gsmarena.com/apple_iphone_14_pro-11860.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "apple_iphone_15_pro-12557",
+      "slug": "apple_iphone_15_pro-12557",
+      "brand": "Apple",
+      "name": "Apple iPhone 15 Pro",
+      "release": {
+        "announced": "2023, September 12",
+        "released": "Available. Released 2023, September 22",
+        "release_year": 2023,
+        "release_month": "September"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-15-pro.jpg",
+      "display": {
+        "size_inches": 6.1,
+        "size_raw": "6.1 inches, 91.3 cm2 (~88.2% screen-to-body ratio)",
+        "type": "LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (HBM)",
+        "refresh_rate_hz": 120,
+        "resolution": "1179 x 2556 pixels, 19.5:9 ratio (~461 ppi density)",
+        "protection": "Ceramic Shield glass"
+      },
+      "chipset": "Apple A17 Pro (3 nm)",
+      "cpu": "Hexa-core (2x3.78 GHz + 4x2.11 GHz)",
+      "gpu": "Apple GPU (6-core graphics)",
+      "os": "iOS 17, upgradable to iOS 27.2",
+      "ram_options_gb": [
+        8
+      ],
+      "storage_options_gb": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 8
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 8
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 8
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 8
+        }
+      ],
+      "memory_raw": "128GB 8GB RAM, 256GB 8GB RAM, 512GB 8GB RAM, 1TB 8GB RAM",
+      "battery_mah": 3274,
+      "battery_raw": "Li-Ion 3274 mAh",
+      "charging": "Wired, PD2.0, 50% in 30 min 15W wireless (MagSafe) 15W wireless (Qi2) - requires iOS 17.2 update 4.5W reverse wired",
+      "main_camera": "48 MP, f/1.8, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS 12 MP, f/2.8, 77mm (telephoto), 1/3.5\", 1.0µm, PDAF, OIS, 3x optical zoom 12 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\", 1.4µm, dual pixel PDAF TOF 3D LiDAR scanner (depth)",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "12 MP, f/1.9, 23mm (wide), 1/3.6\", 1.0µm, PDAF, OIS SL 3D, (depth/biometrics sensor)",
+      "weight_g": 187,
+      "weight_raw": "187 g (6.60 oz)",
+      "dimensions": "146.6 x 70.6 x 8.3 mm (5.77 x 2.78 x 0.33 in)",
+      "prices": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 8,
+          "price_usd": 999
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 8,
+          "price_usd": 1099
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 8,
+          "price_usd": 1299
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 8,
+          "price_usd": 1499
+        }
+      ],
+      "prices_note": "US launch prices (Sep 2023): $999 (128GB), $1,099 (256GB), $1,299 (512GB), $1,499 (1TB).",
+      "price_source_url": "https://9to5mac.com/2023/09/15/iphone-15-and-iphone-15-pro-now-available-for-pre-order/",
+      "gsmarena_price_listed": "$ 414.88 / £ 435.00 / € 620.00",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/apple_iphone_15_pro-review-2620.php",
+        "summary": "Every now and then, Apple forces you to choose between more than just size when you're out for this year's \"best iPhone ever\" - there have been instances where the Max one-ups the 'regular' Pro in that one line in the camera specsheet. Such is the case with the iPhone 15 Pro which only gets a moderate telephoto camera and not the longer reach of the Pro Max."
+      },
+      "specs_source_url": "https://www.gsmarena.com/apple_iphone_15_pro-12557.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "google_pixel_10_pro_xl_5g-13988",
+      "slug": "google_pixel_10_pro_xl_5g-13988",
+      "brand": "Google",
+      "name": "Google Pixel 10 Pro XL",
+      "release": {
+        "announced": "2025, August 20",
+        "released": "Available. Released 2025, August 28",
+        "release_year": 2025,
+        "release_month": "August"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10-pro-xl-.jpg",
+      "display": {
+        "size_inches": 6.8,
+        "size_raw": "6.8 inches, 109.7 cm2 (~88.0% screen-to-body ratio)",
+        "type": "LTPO OLED, 120Hz, HDR10+, 2200 nits (HBM), 3300 nits (peak)",
+        "refresh_rate_hz": 120,
+        "resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2"
+      },
+      "chipset": "Google Tensor G5 (3 nm)",
+      "cpu": "Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520)",
+      "gpu": "PowerVR DXT-48-1536",
+      "os": "Android 16, upgradable to Android 17, up to 7 major OS updates",
+      "ram_options_gb": [
+        16
+      ],
+      "storage_options_gb": [
+        256,
+        512,
+        1024
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16
+        }
+      ],
+      "memory_raw": "256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+      "battery_mah": 5200,
+      "battery_raw": "Li-Ion 5200 mAh",
+      "charging": "45W wired, PD3.0, PPS, 70% in 30 min 25W wireless (magnetic), Qi2 Reverse wired Bypass charging",
+      "main_camera": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF,",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+      "weight_g": 232,
+      "weight_raw": "232 g (8.18 oz)",
+      "dimensions": "162.8 x 76.6 x 8.5 mm (6.41 x 3.02 x 0.33 in)",
+      "prices": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 16,
+          "price_usd": 1199
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16,
+          "price_usd": 1319
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16,
+          "price_usd": 1549
+        }
+      ],
+      "prices_note": "US launch MSRP (Aug 2025): $1,199 (256GB), $1,319 (512GB), $1,549 (1TB).",
+      "price_source_url": "https://www.phonearena.com/phones/Google-Pixel-10-Pro-XL_id12719",
+      "gsmarena_price_listed": "$ 507.97 / £ 578.00 / € 734.00",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/google_pixel_10_pro_xl-review-2881.php",
+        "summary": "The Pixel 10 lineup is a familiar sight - so familiar, in fact, you might even mistake the 10 Pro XL for last year's model. Virtually unchanged on the outside, the latest generation of the ultimate Google phone comes with minor internal upgrades and an even stronger focus on software and AI."
+      },
+      "specs_source_url": "https://www.gsmarena.com/google_pixel_10_pro_xl_5g-13988.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "samsung_galaxy_s25+-13609",
+      "slug": "samsung_galaxy_s25+-13609",
+      "brand": "Samsung",
+      "name": "Samsung Galaxy S25+",
+      "release": {
+        "announced": "2025, January 22",
+        "released": "Available. Released 2025, February 03",
+        "release_year": 2025,
+        "release_month": "January"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-plus-sm-s936.jpg",
+      "display": {
+        "size_inches": 6.7,
+        "size_raw": "6.7 inches, 110.2 cm2 (~91.8% screen-to-body ratio)",
+        "type": "Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak)",
+        "refresh_rate_hz": 120,
+        "resolution": "1440 x 3120 pixels, 19.5:9 ratio (~513 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2"
+      },
+      "chipset": "Qualcomm SM8750-AC Snapdragon 8 Elite (3 nm)",
+      "cpu": "Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+      "gpu": "Adreno 830 (1200 MHz)",
+      "os": "Android 15, upgradable to Android 17, up to 7 major OS updates, One UI 9",
+      "ram_options_gb": [
+        12
+      ],
+      "storage_options_gb": [
+        256,
+        512
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 12
+        }
+      ],
+      "memory_raw": "256GB 12GB RAM, 512GB 12GB RAM",
+      "battery_mah": 4900,
+      "battery_raw": "Li-Ion 4900 mAh",
+      "charging": "45W wired, PD3.0, 65% in 30 min 15W wireless (Qi2 Ready) 4.5W reverse wireless",
+      "main_camera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS 10 MP, f/2.4, 67mm (telephoto), 1/3.94\", 1.0µm, PDAF, OIS, 3x optical zoom 12 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\" 1.4µm, Super Steady video",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "12 MP, f/2.2, 26mm (wide), 1/3.2\", 1.12µm, dual pixel PDAF",
+      "weight_g": 190,
+      "weight_raw": "190 g (6.70 oz)",
+      "dimensions": "158.4 x 75.8 x 7.3 mm (6.24 x 2.98 x 0.29 in)",
+      "prices": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12,
+          "price_usd": 999.99
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 12,
+          "price_usd": 1119.99
+        }
+      ],
+      "prices_note": "US launch MSRP (Jan/Feb 2025): $999.99 (256GB), $1,119.99 (512GB), per Samsung's US MSRP price file.",
+      "price_source_url": "https://blog.rottenwifi.com/galaxy-s25-lineup-specs-u-s-launch-prices-and-what-changed/",
+      "gsmarena_price_listed": "$ 549.00 / £ 484.99 / € 600.90",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/samsung_galaxy_s25_plus-review-2795.php",
+        "summary": "One does not simply go and buy the Galaxy S25+. You need to specifically want the in-between model, the version that didn't become an Ultra and instead turned out as an enlarged Galaxy S25. And this year the reason for getting the Plus model has a name and that's the Snapdragon 8 Elite chip."
+      },
+      "specs_source_url": "https://www.gsmarena.com/samsung_galaxy_s25+-13609.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "samsung_galaxy_z_flip7-13712",
+      "slug": "samsung_galaxy_z_flip7-13712",
+      "brand": "Samsung",
+      "name": "Samsung Galaxy Z Flip 7",
+      "release": {
+        "announced": "2025, July 09",
+        "released": "Available. Released 2025, July 25",
+        "release_year": 2025,
+        "release_month": "July"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-flip7.jpg",
+      "display": {
+        "size_inches": 6.9,
+        "size_raw": "6.9 inches, 111.2 cm 2 (~88.7% screen-to-body ratio); Cover display: Super AMOLED, 120Hz, 2600 nits (peak), 4.1 inches, 948 x 1048 pixels (Gorilla Glass Victus 2)",
+        "type": "Foldable Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak)",
+        "refresh_rate_hz": 120,
+        "resolution": "1080 x 2520 pixels, 21:9 ratio (~397 ppi density)",
+        "protection": null
+      },
+      "chipset": "Exynos 2500 (3 nm)",
+      "cpu": "10-core (1x3.3GHz Cortex-X925 & 2x2.74GHz Cortex-A725 & 5x2.36GHz Cortex-A725 & 2x1.8GHz Cortex-A520)",
+      "gpu": "Xclipse 950",
+      "os": "Android 16, upgradable to Android 17, up to 7 major OS updates, One UI 9",
+      "ram_options_gb": [
+        12
+      ],
+      "storage_options_gb": [
+        256,
+        512
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 12
+        }
+      ],
+      "memory_raw": "256GB 12GB RAM, 512GB 12GB RAM",
+      "battery_mah": 4300,
+      "battery_raw": "4300 mAh",
+      "charging": "25W wired, QC2.0, 50% in 30 min 15W wireless 4.5W reverse wireless",
+      "main_camera": "50 MP, f/1.8, 23mm (wide), 1/1.57\", 1.0µm, dual pixel PDAF, OIS 12 MP, f/2.2, 13mm, 123˚ (ultrawide), 1/3.2\", 1.12µm",
+      "main_camera_setup": "Dual",
+      "selfie_camera": "10 MP, f/2.2, 23mm (wide), 1/3.0\", 1.22µm",
+      "weight_g": 188,
+      "weight_raw": "188 g (6.63 oz)",
+      "dimensions": "Unfolded: 166.7 x 75.2 x 6.5 mm Folded: 85.5 x 75.2 x 13.7 mm",
+      "prices": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12,
+          "price_usd": 1099.99
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 12,
+          "price_usd": 1219.99
+        }
+      ],
+      "prices_note": "US launch prices per Samsung MSRP. Note: AndroidHeadlines lists the 512GB at $1,199.99; $1,219.99 is corroborated by Samsung's March 2026 MSRP sheet and multiple other sources.",
+      "price_source_url": "https://blog.rottenwifi.com/samsung-galaxy-z-flip-7-release-date-price-specs-rumours/",
+      "gsmarena_price_listed": "$ 444.71 / £ 564.25 / € 610.50 / ₹ 109,999",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/samsung_galaxy_z_flip7-review-2857.php",
+        "summary": "Bigger displays and more battery in a slimmer body - reads like a promising summary of the upgrades that the Galaxy Z Flip7 brings. Samsung's better clamshell for 2025 is another one of those refreshes that won't shake up the industry, but should be guaranteed to keep sales high."
+      },
+      "specs_source_url": "https://www.gsmarena.com/samsung_galaxy_z_flip7-13712.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "google_pixel_9_pro_xl-13217",
+      "slug": "google_pixel_9_pro_xl-13217",
+      "brand": "Google",
+      "name": "Google Pixel 9 Pro XL",
+      "release": {
+        "announced": "2024, August 13",
+        "released": "Available. Released 2024, August 22",
+        "release_year": 2024,
+        "release_month": "August"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-pro-xl-.jpg",
+      "display": {
+        "size_inches": 6.8,
+        "size_raw": "6.8 inches, 109.7 cm 2 (~88.0% screen-to-body ratio)",
+        "type": "LTPO OLED, 120Hz, HDR10+, 2000 nits (HBM), 3000 nits (peak)",
+        "refresh_rate_hz": 120,
+        "resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2"
+      },
+      "chipset": "Google Tensor G4 (4 nm)",
+      "cpu": "Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520)",
+      "gpu": "Mali-G715 MC7",
+      "os": "Android 14, upgradable to Android 17, up to 7 major OS updates",
+      "ram_options_gb": [
+        16
+      ],
+      "storage_options_gb": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16
+        }
+      ],
+      "memory_raw": "128GB 16GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+      "battery_mah": 5060,
+      "battery_raw": "Li-Ion 5060 mAh",
+      "charging": "37W wired, PD3.0, PPS, 70% in 30 min 23W wireless (w/ Pixel Stand) 12W wireless (w/ Qi compatible charger) Reverse wireless Bypass charging",
+      "main_camera": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF,",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+      "weight_g": 221,
+      "weight_raw": "221 g (7.80 oz)",
+      "dimensions": "162.8 x 76.6 x 8.5 mm (6.41 x 3.02 x 0.33 in)",
+      "prices": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 16,
+          "price_usd": 1099
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 16,
+          "price_usd": 1199
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16,
+          "price_usd": 1319
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16,
+          "price_usd": 1549
+        }
+      ],
+      "prices_note": "US launch prices (Google Store, August 2024).",
+      "price_source_url": "https://mefmobile.org/google-pixel-9-pro-xl-specs-release-date-prices-news-us/",
+      "gsmarena_price_listed": "$ 461.98 / £ 388.86 / € 495.00",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/google_pixel_9_pro_xl-review-2738.php",
+        "summary": "August feels like October not because of the weather, but because Google announced the ninth Pixel generation early. It's all about AI and cameras, of course, new hardware and plenty of software updates."
+      },
+      "specs_source_url": "https://www.gsmarena.com/google_pixel_9_pro_xl-13217.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "google_pixel_10_pro_fold-14014",
+      "slug": "google_pixel_10_pro_fold-14014",
+      "brand": "Google",
+      "name": "Google Pixel 10 Pro Fold",
+      "release": {
+        "announced": "2025, August 20",
+        "released": "Available. Released 2025, October 09",
+        "release_year": 2025,
+        "release_month": "October"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10-pro-fold--.jpg",
+      "display": {
+        "size_inches": 8.0,
+        "size_raw": "8.0 inches, 206.3 cm 2 (~88.4% screen-to-body ratio); Cover display: OLED, 120Hz, HDR, Corning Gorilla Glass Victus 2, 6.4 inches, 1080 x 2364 pixels, 2000 nits (HBM), 3000 nits (peak)",
+        "type": "Foldable LTPO OLED, 120Hz, HDR10+, 1800 nits (HBM), 3000 nits (peak)",
+        "refresh_rate_hz": 120,
+        "resolution": "2076 x 2152 pixels, 1:1 ratio (~374 ppi density)",
+        "protection": null
+      },
+      "chipset": "Google Tensor G5 (3 nm)",
+      "cpu": "Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520)",
+      "gpu": "PowerVR DXT-48-1536",
+      "os": "Android 16, upgradable to Android 17, up to 7 major OS updates",
+      "ram_options_gb": [
+        16
+      ],
+      "storage_options_gb": [
+        256,
+        512,
+        1024
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16
+        }
+      ],
+      "memory_raw": "256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+      "battery_mah": 5015,
+      "battery_raw": "5015 mAh",
+      "charging": "30W wired, PPS, 50% in 30 min 15W wireless (magnetic), Qi2 Bypass charging",
+      "main_camera": "48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, OIS 10.8 MP, f/3.1, 112mm (telephoto), 1/3.2\", dual pixel PDAF, OIS, 5x optical zoom 10.5 MP, f/2.2, 127˚ (ultrawide), 1/3.4\", PDAF",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "10 MP, f/2.2, 23mm (wide), 1/3.94\", PDAF Cover camera: 10 MP, f/2.2, 23mm (wide), 1/3.94\", PDAF",
+      "weight_g": 258,
+      "weight_raw": "258 g (9.10 oz)",
+      "dimensions": "Unfolded: 155.2 x 150.4 x 5.2 mm Folded: 155.2 x 76.3 x 10.8 mm",
+      "prices": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 16,
+          "price_usd": 1799
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16,
+          "price_usd": 1919
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16,
+          "price_usd": 2149
+        }
+      ],
+      "prices_note": "US launch prices (Google Store, October 2025).",
+      "price_source_url": "https://www.itechguides.com/google-pixel-10-pro-fold-review-finally-a-more-durable-foldable/",
+      "gsmarena_price_listed": "$ 764.75 / £ 899.99 / € 1,041.06 / ₹ 157,200",
+      "review": null,
+      "specs_source_url": "https://www.gsmarena.com/google_pixel_10_pro_fold-14014.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "oneplus_15_5g-14206",
+      "slug": "oneplus_15_5g-14206",
+      "brand": "OnePlus",
+      "name": "OnePlus 15",
+      "release": {
+        "announced": "2025, October 27",
+        "released": "Available. Released 2025, October 28",
+        "release_year": 2025,
+        "release_month": "October"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-15.jpg",
+      "display": {
+        "size_inches": 6.78,
+        "size_raw": "6.78 inches, 112.4 cm 2 (~90.8% screen-to-body ratio)",
+        "type": "LTPO AMOLED, 1B colors, 165Hz, PWM, Dolby Vision, HDR10+, HDR Vivid, 800 nits (typ), 1800 nits (HBM)",
+        "refresh_rate_hz": 165,
+        "resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2"
+      },
+      "chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+      "cpu": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+      "gpu": "Adreno 840",
+      "os": "Android 16, upgradable to Android 17, OxygenOS 17 (Global), ColorOS (China)",
+      "ram_options_gb": [
+        12,
+        16
+      ],
+      "storage_options_gb": [
+        256,
+        512,
+        1024
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16
+        }
+      ],
+      "memory_raw": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+      "battery_mah": 7300,
+      "battery_raw": "Si/C Li-Ion 7300 mAh",
+      "charging": "120W wired, 120W UFCS, 55W PPS, 36W PD, 36W QC, 50% in 15 min, 100% in 40 min 50W wireless 10W reverse wireless 5W reverse wired Bypass charging",
+      "main_camera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), 1/2.76\", 0.64µm, 3.5x optical zoom, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\", 0.61µm, PDAF",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "32 MP, f/2.4, 21mm (wide), 1/2.74\", 0.64µm, AF",
+      "weight_g": 211,
+      "weight_raw": "211 g or 215 g (7.44 oz)",
+      "dimensions": "161.4 x 76.7 x 8.1 mm (6.35 x 3.02 x 0.32 in)",
+      "prices": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12,
+          "price_usd": 899.99
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16,
+          "price_usd": 999.99
+        }
+      ],
+      "prices_note": "US launch prices; only 12GB/256GB and 16GB/512GB were sold in the US (256GB/16GB, 512GB/12GB and 1TB are other-market variants). US sales were delayed by the FCC certification hold during the 2025 government shutdown, with pre-orders from Dec 4, 2025; global release Oct 28, 2025.",
+      "price_source_url": "https://www.droid-life.com/2025/11/13/oneplus-15-costs-899-but-the-us-government-shutdown-is-delaying-it/",
+      "gsmarena_price_listed": "$ 899.99 / £ 869.00 / ₹ 85,999",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/oneplus_15-review-2898.php",
+        "summary": "It's about time for the next-generation OnePlus phones, and the 15 is right on time. The new handset gets a complete design overhaul, upgraded hardware (in most cases) and keeps the familiar formula to undercut the mass flagship phones without making too many compromises along the way."
+      },
+      "specs_source_url": "https://www.gsmarena.com/oneplus_15_5g-14206.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "oneplus_12r-12727",
+      "slug": "oneplus_12r-12727",
+      "brand": "OnePlus",
+      "name": "OnePlus 12R",
+      "release": {
+        "announced": "2024, January 23",
+        "released": "Available. Released 2024, February 06",
+        "release_year": 2024,
+        "release_month": "February"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-12r-new.jpg",
+      "display": {
+        "size_inches": 6.78,
+        "size_raw": "6.78 inches, 111.7 cm 2 (~90.9% screen-to-body ratio)",
+        "type": "LTPO4 AMOLED, 1B colors, 120Hz, HDR10+, Dolby Vision, 1600 nits (HBM), 4500 nits (peak)",
+        "refresh_rate_hz": 120,
+        "resolution": "1264 x 2780 pixels (~450 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2"
+      },
+      "chipset": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm)",
+      "cpu": "Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+      "gpu": "Adreno 740",
+      "os": "Android 14, up to 3 major OS updates, OxygenOS 15",
+      "ram_options_gb": [
+        8,
+        12,
+        16
+      ],
+      "storage_options_gb": [
+        128,
+        256
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 8
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 8
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 16
+        }
+      ],
+      "memory_raw": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM",
+      "battery_mah": 5500,
+      "battery_raw": "Li-Ion 5500 mAh",
+      "charging": "100W wired, 100% in 26 min",
+      "main_camera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS 8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm 2 MP (macro)",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "16 MP, f/2.4, 26mm (wide), 1/3\", 1.0µm",
+      "weight_g": 207,
+      "weight_raw": "207 g (7.30 oz)",
+      "dimensions": "163.3 x 75.3 x 8.8 mm (6.43 x 2.96 x 0.35 in)",
+      "prices": [
+        {
+          "storage_gb": 128,
+          "ram_gb": 8,
+          "price_usd": 499.99
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 16,
+          "price_usd": 599.99
+        }
+      ],
+      "prices_note": "US launch prices; only 8GB/128GB and 16GB/256GB were sold in the US (256GB 8GB/12GB variants are other markets). Later permanently cut to $399/$499 — launch prices shown.",
+      "price_source_url": "https://www.acciyo.com/oneplus-12r-price-for-8gb-and-16gb-models-in-the-us-india-and-globally/",
+      "gsmarena_price_listed": "$ 399.99 / £ 875.00",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/oneplus_12r-review-2665.php",
+        "summary": "Is it an R, or is it more of a T in disguise - the OnePlus 12R goes global for a change. In the past, the R models were typically a repackage of a China-only OnePlus Ace, to be sold only in India."
+      },
+      "specs_source_url": "https://www.gsmarena.com/oneplus_12r-12727.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "battery_mah": 6100,
+      "battery_raw": "Si/C Li-Ion 6100 mAh",
+      "brand": "Xiaomi",
+      "charging": "90W wired, PD3.0, QC3+ 50W wireless 10W reverse wireless",
+      "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+      "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+      "dimensions": "161.3 x 75.3 x 8.4 mm or 8.7 mm",
+      "display": {
+        "protection": "Shatterproof glass (2024 gen)",
+        "refresh_rate_hz": 120,
+        "resolution": "1440 x 3200 pixels, 20:9 ratio (~522 ppi density)",
+        "size_inches": 6.73,
+        "size_raw": "6.73 inches, 108.9 cm2 (~89.7% screen-to-body ratio)",
+        "type": "LTPO AMOLED, 68B colors, 120Hz, 1920Hz PWM, Dolby Vision, HDR10+, 3200 nits (peak)"
+      },
+      "gpu": "Adreno 830",
+      "gsmarena_price_listed": "About 690 EUR",
+      "id": "xiaomi_15_pro-13473",
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15-pro.jpg",
+      "main_camera": "50 MP, f/1.4, 23mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS 50 MP, f/2.5, 120mm (periscope telephoto), PDAF (30cm - ∞), OIS, 5x optical zoom 50 MP, f/2.2, 14mm, 115˚ (ultrawide), AF",
+      "main_camera_setup": "Triple",
+      "memory_raw": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+      "memory_variants": [
+        {
+          "ram_gb": 12,
+          "storage_gb": 256
+        },
+        {
+          "ram_gb": 16,
+          "storage_gb": 512
+        },
+        {
+          "ram_gb": 16,
+          "storage_gb": 1024
+        }
+      ],
+      "name": "Xiaomi 15 Pro",
+      "os": "Android 15, HyperOS 2",
+      "price_source_url": null,
+      "prices": [],
+      "prices_note": "China-only model — not officially sold in the US; no verified US launch price.",
+      "ram_options_gb": [
+        12,
+        16
+      ],
+      "release": {
+        "announced": "2024, October 29",
+        "release_month": "October",
+        "release_year": 2024,
+        "released": "Available. Released 2024, October 29"
+      },
+      "review": null,
+      "selfie_camera": "32 MP, f/2.0, 22mm (wide), 0.7µm",
+      "slug": "xiaomi_15_pro-13473",
+      "specs_source_url": "https://www.gsmarena.com/xiaomi_15_pro-13473.php",
+      "storage_options_gb": [
+        256,
+        512,
+        1024
+      ],
+      "verified_at": "2026-12-02",
+      "weight_g": 213,
+      "weight_raw": "213 g or 219 g (7.51 oz)"
+    },
+    {
+      "battery_mah": 5110,
+      "battery_raw": "5110 mAh",
+      "brand": "Xiaomi",
+      "charging": "120W wired",
+      "chipset": "Qualcomm SM7635 Snapdragon 7s Gen 3 (4 nm)",
+      "cpu": "Octa-core (1x2.5 GHz Cortex-A720 & 3x2.4 GHz Cortex-A720 & 4x1.8 GHz Cortex-A520)",
+      "dimensions": "162.5 x 74.7 x 8.8 mm (6.40 x 2.94 x 0.35 in)",
+      "display": {
+        "protection": "Corning Gorilla Glass Victus 2",
+        "refresh_rate_hz": 120,
+        "resolution": "1220 x 2712 pixels, 20:9 ratio (~446 ppi density)",
+        "size_inches": 6.67,
+        "size_raw": "6.67 inches, 107.4 cm2 (~88.5% screen-to-body ratio)",
+        "type": "AMOLED, 68B colors, 120Hz, 1920Hz PWM, HDR10+, Dolby Vision, 3000 nits (peak)"
+      },
+      "gpu": "Adreno 810",
+      "gsmarena_price_listed": "$ 349.99 / £ 341.30 / € 299.00",
+      "id": "xiaomi_redmi_note_14_pro+_5g_(global)-13612",
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-14-pro-plus-5g-gl.jpg",
+      "main_camera": "200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, multi-directional PDAF, OIS 8 MP, f/2.2, 15mm, 120˚ (ultrawide), 1/4.0\", 1.12µm 2 MP (macro)",
+      "main_camera_setup": "Triple",
+      "memory_raw": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+      "memory_variants": [
+        {
+          "ram_gb": 8,
+          "storage_gb": 256
+        },
+        {
+          "ram_gb": 12,
+          "storage_gb": 256
+        },
+        {
+          "ram_gb": 12,
+          "storage_gb": 512
+        },
+        {
+          "ram_gb": 16,
+          "storage_gb": 512
+        }
+      ],
+      "name": "Xiaomi Redmi Note 14 Pro+",
+      "os": "Android 14, up to 3 major OS updates, HyperOS",
+      "price_source_url": null,
+      "prices": [],
+      "prices_note": "Not officially sold in the US; no verified US launch price.",
+      "ram_options_gb": [
+        8,
+        12,
+        16
+      ],
+      "release": {
+        "announced": "2025, January 10",
+        "release_month": "January",
+        "release_year": 2025,
+        "released": "Available. Released 2025, January 15"
+      },
+      "review": {
+        "source": "GSMArena",
+        "summary": "The iconic Redmi Note series is here, and as usual, the Pro+ model sits on top as the most feature-rich and powerful of the bunch. The 14 Pro+ appears to come with several upgrades over its predecessor, potentially justifying the price hike.",
+        "url": "https://www.gsmarena.com/xiaomi_redmi_note_14_pro_plus-review-2788.php"
+      },
+      "selfie_camera": "20 MP, f/2.2, 21mm (wide), 1/4.0\", 0.7µm",
+      "slug": "xiaomi_redmi_note_14_pro+_5g_(global)-13612",
+      "specs_source_url": "https://www.gsmarena.com/xiaomi_redmi_note_14_pro+_5g_(global)-13612.php",
+      "storage_options_gb": [
+        256,
+        512
+      ],
+      "verified_at": "2026-12-02",
+      "weight_g": 205,
+      "weight_raw": "205 g or 210 g (7.23 oz)"
+    },
+    {
+      "battery_mah": 6000,
+      "battery_raw": "Li-Po 6000 mAh",
+      "brand": "Xiaomi",
+      "charging": "90W wired, PD3.0, QC3+, 100% in 37 min",
+      "chipset": "Qualcomm SM8650-AB Snapdragon 8 Gen 3 (4 nm)",
+      "cpu": "Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520)",
+      "dimensions": "160.3 x 75 x 8.1 mm (6.31 x 2.95 x 0.32 in)",
+      "display": {
+        "protection": "Corning Gorilla Glass 7i",
+        "refresh_rate_hz": 120,
+        "resolution": "1440 x 3200 pixels, 20:9 ratio (~526 ppi density)",
+        "size_inches": 6.67,
+        "size_raw": "6.67 inches, 107.4 cm2 (~89.3% screen-to-body ratio)",
+        "type": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, Dolby Vision, HDR10+, 1800 nits (HBM), 3200 nits (peak)"
+      },
+      "gpu": "Adreno 750",
+      "gsmarena_price_listed": "$ 530.00 / € 429.00",
+      "id": "xiaomi_poco_f7_pro-13724",
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f7-pro.jpg",
+      "main_camera": "50 MP, f/1.6, 24mm (wide), 1/1.55\", 1.0µm, dual pixel PDAF, OIS 8 MP, f/2.2, (ultrawide), 1/4.0\", 1.12µm",
+      "main_camera_setup": "Dual",
+      "memory_raw": "256GB 12GB RAM, 512GB 12GB RAM",
+      "memory_variants": [
+        {
+          "ram_gb": 12,
+          "storage_gb": 256
+        },
+        {
+          "ram_gb": 12,
+          "storage_gb": 512
+        }
+      ],
+      "name": "Xiaomi Poco F7 Pro",
+      "os": "Android 15, HyperOS 2",
+      "price_source_url": null,
+      "prices": [],
+      "prices_note": "Not officially sold in the US; no verified US launch price. Global launch pricing was reported as $499 (12/256GB) / $549 (12/512GB), but that is not a US launch price.",
+      "ram_options_gb": [
+        12
+      ],
+      "release": {
+        "announced": "2025, March 27",
+        "release_month": "March",
+        "release_year": 2025,
+        "released": "Available. Released 2025, March 27"
+      },
+      "review": {
+        "source": "GSMArena",
+        "summary": "A new generation of Poco F Pro is at our doorstep, iterating on a proven concept. The F7 Pro brings a powerful chipset, top-quality display, and a sizable battery, all at a relatively low price made possible by a more modest approach to cameras.",
+        "url": "https://www.gsmarena.com/poco_f7_pro-review-2813.php"
+      },
+      "selfie_camera": "20 MP, (wide)",
+      "slug": "xiaomi_poco_f7_pro-13724",
+      "specs_source_url": "https://www.gsmarena.com/xiaomi_poco_f7_pro-13724.php",
+      "storage_options_gb": [
+        256,
+        512
+      ],
+      "verified_at": "2026-12-02",
+      "weight_g": 206,
+      "weight_raw": "206 g (7.27 oz)"
+    },
+    {
+      "battery_mah": 5000,
+      "battery_raw": "5000 mAh",
+      "brand": "Nothing",
+      "charging": "50W wired, 50% in 19 min, 100% in 56 min",
+      "chipset": "Qualcomm SM7635 Snapdragon 7s Gen 3 (4 nm)",
+      "cpu": "Octa-core (1x2.5 GHz Cortex-A720 & 3x2.4 GHz Cortex-A720 & 4x1.8 GHz Cortex-A520)",
+      "dimensions": "163.5 x 77.5 x 8.4 mm (6.44 x 3.05 x 0.33 in)",
+      "display": {
+        "protection": "Panda Glass",
+        "refresh_rate_hz": 120,
+        "resolution": "1080 x 2392 pixels (~387 ppi density)",
+        "size_inches": 6.77,
+        "size_raw": "6.77 inches, 111.5 cm2 (~88.0% screen-to-body ratio)",
+        "type": "AMOLED, 1B colors, 120Hz, 2160Hz PWM, HDR10+, 800 nits (typ), 1300 nits (HBM), 3000 nits (peak)"
+      },
+      "gpu": "Adreno 810",
+      "gsmarena_price_listed": "About 440 EUR",
+      "id": "nothing_phone_(3a)_pro-13649",
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-3a-pro-new.jpg",
+      "main_camera": "50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS 50 MP, f/2.6, 70mm (periscope telephoto) (15cm - ∞), 1/1.95\", 0.8µm, PDAF, OIS, 3x optical zoom 8 MP, f/2.2, 15mm, 120˚ (ultrawide), 1/4.0\", 1.12µm",
+      "main_camera_setup": "Triple",
+      "memory_raw": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+      "memory_variants": [
+        {
+          "ram_gb": 8,
+          "storage_gb": 128
+        },
+        {
+          "ram_gb": 8,
+          "storage_gb": 256
+        },
+        {
+          "ram_gb": 12,
+          "storage_gb": 256
+        }
+      ],
+      "name": "Nothing Phone 3a Pro",
+      "os": "Android 15, upgradable to Android 17, Nothing OS 5, up to 3 major OS updates",
+      "price_source_url": "https://www.notebookcheck.net/Nothing-Phone-3a-series-makes-its-way-to-the-US-with-a-379-starting-price.972258.0.html",
+      "prices": [
+        {
+          "price_usd": 459,
+          "ram_gb": 12,
+          "storage_gb": 256
+        }
+      ],
+      "prices_note": "US price $459 for 12GB/256GB, sold in the US only through Nothing's Beta Program (Mar 2025).",
+      "ram_options_gb": [
+        8,
+        12
+      ],
+      "release": {
+        "announced": "2025, March 04",
+        "release_month": "March",
+        "release_year": 2025,
+        "released": "Available. Released 2025, March 25"
+      },
+      "review": {
+        "source": "GSMArena",
+        "summary": "Nothing has already built an interesting portfolio since the company's inception just two years ago, and the new Phone (3a) Pro and Phone (3a) slot in there just right. It is kind of odd that the company is releasing an \"a\" variant of a phone ahead of the actual Nothing phone (3), let alone two different models, but approaching phone launches unusually is part of the company's ethos.",
+        "url": "https://www.gsmarena.com/nothing_phone_3a_pro-review-2809.php"
+      },
+      "selfie_camera": "50 MP, f/2.2, 24mm (wide), 1/2.76\"",
+      "slug": "nothing_phone_(3a)_pro-13649",
+      "specs_source_url": "https://www.gsmarena.com/nothing_phone_(3a)_pro-13649.php",
+      "storage_options_gb": [
+        128,
+        256
+      ],
+      "verified_at": "2026-12-02",
+      "weight_g": 211,
+      "weight_raw": "211 g (7.44 oz)"
+    },
+    {
+      "battery_mah": 6000,
+      "battery_raw": "Si/C Li-Ion 6000 mAh",
+      "brand": "Motorola",
+      "charging": "90W wired, PD3.0 15W wireless 5W reverse wired",
+      "chipset": "Mediatek Dimensity 8350 Extreme (4 nm)",
+      "cpu": "Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510)",
+      "dimensions": "160.7 x 73.1 x 8.2 mm (6.33 x 2.88 x 0.32 in)",
+      "display": {
+        "protection": "Corning Gorilla Glass 7i",
+        "refresh_rate_hz": 120,
+        "resolution": "1220 x 2712 pixels, 20:9 ratio (~444 ppi density)",
+        "size_inches": 6.7,
+        "size_raw": "6.7 inches, 108.4 cm2 (~92.2% screen-to-body ratio)",
+        "type": "P-OLED, 1B colors, 120Hz, 720Hz PWM, HDR10+, 4500 nits peak"
+      },
+      "gpu": "Mali G615-MC6",
+      "gsmarena_price_listed": "$ 444.49 / £ 429.99 / € 420.00 / ₹ 30,190",
+      "id": "motorola_edge_60_pro-13815",
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-60-pro.jpg",
+      "main_camera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS 10 MP, f2.0, 73mm (telephoto), 1/3.94\", 1.0µm, PDAF, 3x optical zoom, OIS 50 MP, f/2.0, 120˚ (ultrawide), 1/2.76\", 0.64µm, PDAF",
+      "main_camera_setup": "Triple",
+      "memory_raw": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+      "memory_variants": [
+        {
+          "ram_gb": 8,
+          "storage_gb": 256
+        },
+        {
+          "ram_gb": 12,
+          "storage_gb": 256
+        },
+        {
+          "ram_gb": 12,
+          "storage_gb": 512
+        },
+        {
+          "ram_gb": 16,
+          "storage_gb": 512
+        }
+      ],
+      "name": "Motorola Edge 60 Pro",
+      "os": "Android 15, up to 3 major OS updates",
+      "price_source_url": null,
+      "prices": [],
+      "prices_note": "Not officially sold in the US; no verified US launch price. US marketplace listings are import/grey-market units, not a US launch price.",
+      "ram_options_gb": [
+        8,
+        12,
+        16
+      ],
+      "release": {
+        "announced": "2025, April 24",
+        "release_month": "April",
+        "release_year": 2025,
+        "released": "Available. Released 2025, April 30"
+      },
+      "review": {
+        "source": "GSMArena",
+        "summary": "Motorola has updated its Edge series right on schedule and the Edge 60, Edge 60 Fusion, and Edge 60 Pro, and Edge 60 Stylus are already available for purchase. Today we are going to explore the Motorola Edge 60 Pro, which brings an updated design, chipset, cameras, and battery compared to the Edge 50 Pro.",
+        "url": "https://www.gsmarena.com/motorola_edge_60_pro-review-2829.php"
+      },
+      "selfie_camera": "50 MP, f/2.0, (wide), 1/2.76\", 0.64µm",
+      "slug": "motorola_edge_60_pro-13815",
+      "specs_source_url": "https://www.gsmarena.com/motorola_edge_60_pro-13815.php",
+      "storage_options_gb": [
+        256,
+        512
+      ],
+      "verified_at": "2026-12-02",
+      "weight_g": 186,
+      "weight_raw": "186 g (6.56 oz)"
+    },
+    {
+      "id": "motorola_razr_2025-13824",
+      "slug": "motorola_razr_2025-13824",
+      "brand": "Motorola",
+      "name": "Motorola Razr 2025",
+      "release": {
+        "announced": "2025, April 24",
+        "released": "Available. Released 2025, May 15",
+        "release_year": 2025,
+        "release_month": "May"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-60.jpg",
+      "display": {
+        "size_inches": 6.9,
+        "size_raw": "6.9 inches, 107.6 cm 2 (~84.9% screen-to-body ratio) Cover display: Second external AMOLED, 1B colors, 90Hz, HDR10+, 1700 nits (peak) 3.6 inches, 1056 x 1066 pixels, 413 ppi, Gorilla Glass Victus",
+        "type": "Foldable LTPO AMOLED, 1B colors, 120Hz, HDR10+, 3000 nits (peak)",
+        "refresh_rate_hz": 120,
+        "resolution": "1080 x 2640 pixels (~413 ppi density)",
+        "protection": null
+      },
+      "chipset": "Mediatek Dimensity 7400X (4 nm)",
+      "cpu": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+      "gpu": "Mali-G615 MC2",
+      "os": "Android 15",
+      "ram_options_gb": [
+        8
+      ],
+      "storage_options_gb": [
+        256
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 8
+        }
+      ],
+      "memory_raw": "256GB 8GB RAM",
+      "battery_mah": 4500,
+      "battery_raw": "Si/C Li-Ion 4500 mAh",
+      "charging": "30W wired 15W wireless",
+      "main_camera": "50 MP, f/1.7, 25mm (wide), 1/1.95\", 0.8µm, dual pixel PDAF, OIS 13 MP, f/2.2, 120˚ (ultrawide), 1/3.0\", 1.12µm, AF",
+      "main_camera_setup": "Dual",
+      "selfie_camera": "32 MP, f/2.4, 25mm (wide), 1/3.14\", 0.7µm",
+      "weight_g": 188,
+      "weight_raw": "188 g (6.63 oz)",
+      "dimensions": "Unfolded: 171.3 x 74 x 7.3 mm Folded: 88.1 x 74 x 15.9 mm",
+      "prices": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 8,
+          "price_usd": 699.99
+        }
+      ],
+      "prices_note": "US launch price, May 2025 (Motorola, $699.99 for 256GB/8GB - the only US configuration).",
+      "price_source_url": "https://www.tomsguide.com/phones/motorola-phones/motorola-razr-2025-review",
+      "gsmarena_price_listed": "$ 289.95",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/motorola_razr_2025_razr_60-review-2842.php",
+        "summary": "A year has gone by and the most affordable Motorola Razr has gotten a refresh alongside its more upmarket Ultra sibling. The Razr 2025 for North America, as well as its counterpart for the rest of the world, the Razr 60, is looking a lot more like a facelift, but perhaps a fresh coat of paint is all that's needed."
+      },
+      "specs_source_url": "https://www.gsmarena.com/motorola_razr_2025-13824.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "vivo_x200_ultra-13762",
+      "slug": "vivo_x200_ultra-13762",
+      "brand": "Vivo",
+      "name": "Vivo X200 Ultra",
+      "release": {
+        "announced": "2025, April 21",
+        "released": "Available. Released 2025, April 29",
+        "release_year": 2025,
+        "release_month": "April"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200-ultra.jpg",
+      "display": {
+        "size_inches": 6.82,
+        "size_raw": "6.82 inches, 113.0 cm 2 (~90.2% screen-to-body ratio)",
+        "type": "LTPO AMOLED, 1B colors, 120Hz, 2160Hz PWM, Dolby Vision, HDR Vivid, 4500 nits (peak)",
+        "refresh_rate_hz": 120,
+        "resolution": "1440 x 3168 pixels (~510 ppi density)",
+        "protection": "Armor glass"
+      },
+      "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+      "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+      "gpu": "Adreno 830",
+      "os": "Android 15, OriginOS 5",
+      "ram_options_gb": [
+        12,
+        16
+      ],
+      "storage_options_gb": [
+        256,
+        512,
+        1024
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16
+        }
+      ],
+      "memory_raw": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+      "battery_mah": 6000,
+      "battery_raw": "Si/C Li-Ion 6000 mAh",
+      "charging": "90W wired, PD, PPS, QC, UFCS 40W wireless Reverse wired Reverse wireless",
+      "main_camera": "50 MP, f/1.7, 35mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, gimbal OIS (CIPA 5.0) 200 MP, f/2.3, 85mm (periscope telephoto), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 5.0), 3.7x optical zoom, macro 3.4:1 (optional add-on zoom lens: f/2.3, 200mm, 2.35x optical zoom, Zeiss optics) 50 MP, f/2.0, 14mm, 116˚ (ultrawide), 1/1.28\", 1.22µm, dual pixel PDAF, OIS (CIPA 5.0)",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "50 MP, f/2.5, 24mm (wide), 1/2.76\", 0.64µm, AF",
+      "weight_g": 229,
+      "weight_raw": "229 g or 232 g (8.08 oz)",
+      "dimensions": "163.1 x 76.8 x 8.7 mm (6.42 x 3.02 x 0.34 in)",
+      "prices": [],
+      "prices_note": "Not officially sold in the US (China-only launch, Apr 2025); no verified USD launch price.",
+      "price_source_url": null,
+      "gsmarena_price_listed": "About 780 EUR",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/vivo_x200_ultra-review-2835.php",
+        "summary": "You can't have it, so that's why you want it, right? Well, no - we know we'll want the vivo X200 Ultra because of its camera greatness, just like we did with the X100 Ultra before."
+      },
+      "specs_source_url": "https://www.gsmarena.com/vivo_x200_ultra-13762.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "oppo_find_x9_pro-14094",
+      "slug": "oppo_find_x9_pro-14094",
+      "brand": "Oppo",
+      "name": "Oppo Find X9 Pro",
+      "release": {
+        "announced": "2025, October 16",
+        "released": "Available. Released 2025, October 22",
+        "release_year": 2025,
+        "release_month": "October"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x9-pro.jpg",
+      "display": {
+        "size_inches": 6.78,
+        "size_raw": "6.78 inches, 112.4 cm 2 (~91.1% screen-to-body ratio)",
+        "type": "LTPO AMOLED, 1B colors, 120Hz, 2160Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 800 nits (typ), 1800 nits (HBM), 3600 nits (peak)",
+        "refresh_rate_hz": 120,
+        "resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2"
+      },
+      "chipset": "Mediatek Dimensity 9500 (3 nm)",
+      "cpu": "Octa-core (1x4.21 GHz C1-Ultra & 3x3.5 GHz C1-Premium & 4x2.7 GHz C1-Pro)",
+      "gpu": "Arm G1-Ultra",
+      "os": "Android 16, up to 5 major OS updates, ColorOS 16",
+      "ram_options_gb": [
+        12,
+        16
+      ],
+      "storage_options_gb": [
+        256,
+        512,
+        1024
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16
+        }
+      ],
+      "memory_raw": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+      "battery_mah": 7500,
+      "battery_raw": "Si/C Li-Ion 7500 mAh",
+      "charging": "80W wired, 80W UFCS, 55W PPS, 11.7W PD 50W wireless 10W reverse wireless",
+      "main_camera": "50 MP, f/1.5, 23mm (wide), 1/1.28\", 1.22µm, multi-directional PDAF, OIS 200 MP, f/2.1, 70mm (periscope telephoto), 1/1.56\", 0.5µm, 3x optical zoom, multi-directional PDAF, OIS 50 MP, f/2.0, 15mm, 120˚ (ultrawide), 1/2.76\", 0.64µm, multi-directional PDAF",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "50 MP, f/2.0, 21mm (wide), 1/2.76\", 0.64µm, PDAF",
+      "weight_g": 224,
+      "weight_raw": "224 g (7.90 oz)",
+      "dimensions": "161.3 x 76.5 x 8.3 mm (6.35 x 3.01 x 0.33 in)",
+      "prices": [],
+      "prices_note": "Not officially sold in the US; no verified USD launch price (import/grey-market listings only, prices vary widely).",
+      "price_source_url": null,
+      "gsmarena_price_listed": "$ 1,745.00 / £ 789.99 / € 1,277.63",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/oppo_find_x9_pro-review-2894.php",
+        "summary": "The Oppo Find X9 Pro has just gone global and is bringing some impressive hardware. There's a lot to like about it outside of its two most obvious selling points, but we'll be quick to admit we're mostly fixated on its massive battery and the new telephoto camera with an optional add-on extender lens."
+      },
+      "specs_source_url": "https://www.gsmarena.com/oppo_find_x9_pro-14094.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "realme_gt_8_pro-14245",
+      "slug": "realme_gt_8_pro-14245",
+      "brand": "Realme",
+      "name": "Realme GT 8 Pro",
+      "release": {
+        "announced": "2025, October 21",
+        "released": "Available. Released 2025, October 21",
+        "release_year": 2025,
+        "release_month": "October"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt8-pro-cn.jpg",
+      "display": {
+        "size_inches": 6.79,
+        "size_raw": "6.79 inches, 112.8 cm 2 (~90.7% screen-to-body ratio)",
+        "type": "AMOLED, 1B colors, 144Hz, HDR10+, HDR Vivid, Dolby Vision, 1000 nits (typ), 2000 nits (HBM), 7000 nits (peak)",
+        "refresh_rate_hz": 144,
+        "resolution": "1440 x 3136 pixels, 19.5:9 ratio (~508 ppi density)",
+        "protection": "Corning Gorilla Glass 7i"
+      },
+      "chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+      "cpu": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+      "gpu": "Adreno 840",
+      "os": "Android 16, up to 4 major OS updates, Realme UI 7.0",
+      "ram_options_gb": [
+        12,
+        16
+      ],
+      "storage_options_gb": [
+        256,
+        512,
+        1024
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 256,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 16
+        },
+        {
+          "storage_gb": 1024,
+          "ram_gb": 16
+        }
+      ],
+      "memory_raw": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+      "battery_mah": 7000,
+      "battery_raw": "Si/C Li-Ion 7000 mAh",
+      "charging": "120W wired, 120W UFCS, 14.4W PD, 55W PPS, 14.4W QC, 15 min to 50%, 43 min to 100% 50W wireless, 79 min to 100% 10W wireless reverse 5W reverse wired",
+      "main_camera": "50 MP, f/1.8, 22mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS 200 MP, f/2.6, 65mm, (periscope telephoto), 1/1.56\", 0.5µm, multi-directional PDAF, OIS, 3x optical zoom 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\", 0.64µm",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "32 MP, f/2.4, 24mm (wide), 1/3.1\", 0.7µm",
+      "weight_g": 214,
+      "weight_raw": "214 g or 218 g (7.69 oz)",
+      "dimensions": "161.8 x 76.9 x 8.2 mm (6.37 x 3.03 x 0.32 in)",
+      "prices": [],
+      "prices_note": "Not officially sold in the US; no verified USD launch price (third-party import listings only, prices conflict).",
+      "price_source_url": null,
+      "gsmarena_price_listed": "$ 1,145.00 / £ 965.00 / € 759.99",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/realme_gt_8_pro-review-2903.php",
+        "summary": "Super bright display, massive battery, high-end chipset - that was the Realme GT 7 Pro. Well, the GT 8 Pro has those things too, but builds on those pillars, adding another level of excellence - it's now got cameraphone aspirations too."
+      },
+      "specs_source_url": "https://www.gsmarena.com/realme_gt_8_pro-14245.php",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "sony_xperia_1_vii_5g-13843",
+      "slug": "sony_xperia_1_vii_5g-13843",
+      "brand": "Sony",
+      "name": "Sony Xperia 1 VII",
+      "release": {
+        "announced": "2025, May 13",
+        "released": "Available. Released 2025, June 04",
+        "release_year": 2025,
+        "release_month": "June"
+      },
+      "image": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-1-vii-violet.jpg",
+      "display": {
+        "size_inches": 6.5,
+        "size_raw": "6.5 inches, 103.7 cm 2 (~86.5% screen-to-body ratio)",
+        "type": "LTPO OLED, 1B colors, 120Hz, HDR BT.2020",
+        "refresh_rate_hz": 120,
+        "resolution": "1080 x 2340 pixels, 19.5:9 ratio (~396 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2"
+      },
+      "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+      "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+      "gpu": "Adreno 830",
+      "os": "Android 15, up to 4 major OS updates",
+      "ram_options_gb": [
+        12
+      ],
+      "storage_options_gb": [
+        256,
+        512
+      ],
+      "memory_variants": [
+        {
+          "storage_gb": 256,
+          "ram_gb": 12
+        },
+        {
+          "storage_gb": 512,
+          "ram_gb": 12
+        }
+      ],
+      "memory_raw": "256GB 12GB RAM, 512GB 12GB RAM",
+      "battery_mah": 5000,
+      "battery_raw": "5000 mAh",
+      "charging": "30W wired, PD3.0, PPS, 50% in 30 min 15W wireless Reverse wireless",
+      "main_camera": "48 MP, f/1.9, 24mm (wide), 1/1.35\", 1.12µm, dual pixel PDAF, OIS 12 MP, f/2.3, 85mm (telephoto), f/3.5, 170mm (telephoto), 1/3.5\", 1.0µm, dual pixel PDAF, 3.5x-7.1x continuous optical zoom, OIS, 4cm macro @ 120mm, no AF 48 MP, f/2.0, 16mm (ultrawide), 1/1.56\", 1.0µm, PDAF",
+      "main_camera_setup": "Triple",
+      "selfie_camera": "12 MP, f/2.0, 24mm (wide), 1/2.9\", 1.22µm",
+      "weight_g": 197,
+      "weight_raw": "197 g (6.95 oz)",
+      "dimensions": "162 x 74 x 8.2 mm (6.38 x 2.91 x 0.32 in)",
+      "prices": [
+        {
+          "storage_gb": 512,
+          "ram_gb": 12,
+          "price_usd": 1499.99
+        }
+      ],
+      "prices_note": "US price for the 512GB model sold unlocked by Sony US ($1,499.99, Jun 2025; NanoReview lists launch MSRP $1,499). 256GB US price not verified.",
+      "price_source_url": "https://us.smartprix.com/mobiles/sony-xperia-1-vii-12gb-ram-512gb-ppd1g3yongjg",
+      "gsmarena_price_listed": "£ 940.00 / € 1,244.00",
+      "review": {
+        "source": "GSMArena",
+        "url": "https://www.gsmarena.com/sony_xperia_1_vii-review-2828.php",
+        "summary": "It's been 7 years since the first Xperia 1 came out. Or is it VII years?"
+      },
+      "specs_source_url": "https://www.gsmarena.com/sony_xperia_1_vii_5g-13843.php",
+      "verified_at": "2026-12-02"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 
 let PHONES=[];
 fetch('/data/phones.json').then(r=>r.json()).then(d=>{PHONES=d.phones; initCompare(); initSearch();});
-function phonePage(p){return '/phones/'+p.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.html';}
+function phonePage(p){return '/phones/'+p.name.toLowerCase().replace(/\+/g,'-plus').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.html';}
 function showSuggest(input, box, onPick){
   const q=input.value.trim().toLowerCase();
   if(q.length<2){box.classList.remove('open');box.innerHTML='';return;}
@@ -35,9 +35,9 @@ function comparePhones(){
   const out=document.getElementById('compareResult');
   if(names.length<2){out.innerHTML='<p>Please pick at least 2 phones to compare.</p>';return;}
   const picked=names.map(findPhone).filter(Boolean);
-  if(picked.length<2){out.innerHTML='<p>One of those phones is not in our database yet (50 phones in this version). Try a phone from the sidebar list.</p>';return;}
+  if(picked.length<2){out.innerHTML='<p>One of those phones is not in our database yet (70 phones in this version). Try a phone from the sidebar list.</p>';return;}
   const rows=[['Phone',''],['Display',''],['Chipset',''],['RAM / Storage',''],['Battery',''],['Main camera',''],['Selfie camera',''],['OS',''],['Weight','']];
-  function val(p,k){ if(k==='Phone') return `<img class="compare-img" src="${p.image}" alt="${p.name}"><br><strong>${p.name}</strong><br><a href="/phones/${p.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}.html">Full specs</a>`;
+  function val(p,k){ if(k==='Phone') return `<img class="compare-img" src="${p.image}" alt="${p.name}"><br><strong>${p.name}</strong><br><a href="/phones/${p.name.toLowerCase().replace(/\+/g,'-plus').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}.html">Full specs</a>`;
     if(k==='Display') return `${p.display.size_inches||''} inch ${p.display.type||''} ${p.display.refresh_rate_hz?p.display.refresh_rate_hz+'Hz':''}`;
     if(k==='Chipset') return p.chipset||'';
     if(k==='RAM / Storage') return p.memory_raw||'';
