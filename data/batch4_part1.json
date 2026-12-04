@@ -1,0 +1,444 @@
+{
+ "phones": [
+  {
+   "id": "apple_iphone_13_pro-11102",
+   "slug": "apple_iphone_13_pro-11102",
+   "brand": "Apple",
+   "name": "Apple iPhone 13 Pro",
+   "release": {
+    "announced": "2021, September 14",
+    "released": "Available. Released 2021, September 24",
+    "release_year": 2021,
+    "release_month": "September"
+   },
+   "image": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-13-pro.jpg",
+   "display": {
+    "size_inches": 6.1,
+    "size_raw": "6.1 inches, 90.2 cm2 (~86.0% screen-to-body ratio)",
+    "type": "Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (HBM), 1200 nits (peak)",
+    "refresh_rate_hz": 120,
+    "resolution": "1170 x 2532 pixels, 19.5:9 ratio (~460 ppi density)",
+    "protection": "Ceramic Shield glass"
+   },
+   "chipset": "Apple A15 Bionic (5 nm)",
+   "cpu": "Hexa-core (2x3.23 GHz Avalanche + 4x1.82 GHz Blizzard)",
+   "gpu": "Apple GPU (5-core graphics)",
+   "os": "iOS 15, upgradable to iOS 27.2",
+   "ram_options_gb": [
+    6
+   ],
+   "storage_options_gb": [
+    128,
+    256,
+    512,
+    1024
+   ],
+   "memory_variants": [
+    {
+     "storage_gb": 128,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 1024,
+     "ram_gb": 6
+    }
+   ],
+   "memory_raw": "128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM, 1TB 6GB RAM",
+   "battery_mah": 3095,
+   "battery_raw": "Li-Ion 3095 mAh (12.11 Wh)",
+   "charging": "Wired, PD2.0, 50% in 30 min 15W wireless (MagSafe) 15W wireless (Qi2) - requires iOS 17.2 update",
+   "main_camera": "12 MP, f/1.5, 26mm (wide), 1/1.7\", 1.9µm, dual pixel PDAF, sensor-shift OIS 12 MP, f/2.8, 77mm (telephoto), PDAF, 1/3.4\", 1.0µm, OIS, 3x optical zoom 12 MP, f/1.8, 13mm, 120˚ (ultrawide), 1/3.4\", 1.0µm, PDAF TOF 3D LiDAR scanner (depth)",
+   "main_camera_setup": "Triple",
+   "selfie_camera": "12 MP, f/2.2, 23mm (wide), 1/3.6\", 1.0µm SL 3D, (depth/biometrics sensor)",
+   "weight_g": 204,
+   "weight_raw": "204 g (7.20 oz)",
+   "dimensions": "146.7 x 71.5 x 7.7 mm (5.78 x 2.81 x 0.30 in)",
+   "prices": [
+    {
+     "storage_gb": 128,
+     "ram_gb": 6,
+     "price_usd": 999
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 6,
+     "price_usd": 1099
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 6,
+     "price_usd": 1299
+    },
+    {
+     "storage_gb": 1024,
+     "ram_gb": 6,
+     "price_usd": 1499
+    }
+   ],
+   "prices_note": "US launch prices (Sep 2021): $999 (128GB), $1,099 (256GB), $1,299 (512GB), $1,499 (1TB).",
+   "price_source_url": "https://swappa.com/blog/how-much-does-an-iphone-13-cost/",
+   "gsmarena_price_listed": "$ 354.99 / £ 299.00 / € 367.29",
+   "review": {
+    "source": "GSMArena",
+    "url": "https://www.gsmarena.com/apple_iphone_13_pro-review-2331.php",
+    "summary": "The 'biggest camera update ever' on an iPhone doesn't have to come in a big iPhone, at least not a Max-sized one - the iPhone 13 Pro will do. Unlike last year, when only the 12 Pro Max got the ultimate camera system, the differences between the two Pro sizes now are simply in quantity, not in quality."
+   },
+   "specs_source_url": "https://www.gsmarena.com/apple_iphone_13_pro-11102.php",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "apple_iphone_13_pro_max-11089",
+   "slug": "apple_iphone_13_pro_max-11089",
+   "brand": "Apple",
+   "name": "Apple iPhone 13 Pro Max",
+   "release": {
+    "announced": "2021, September 14",
+    "released": "Available. Released 2021, September 24",
+    "release_year": 2021,
+    "release_month": "September"
+   },
+   "image": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-13-pro-max.jpg",
+   "display": {
+    "size_inches": 6.7,
+    "size_raw": "6.7 inches, 109.8 cm2 (~87.4% screen-to-body ratio)",
+    "type": "Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (HBM), 1200 nits (peak)",
+    "refresh_rate_hz": 120,
+    "resolution": "1284 x 2778 pixels, 19.5:9 ratio (~458 ppi density)",
+    "protection": "Ceramic Shield glass"
+   },
+   "chipset": "Apple A15 Bionic (5 nm)",
+   "cpu": "Hexa-core (2x3.23 GHz Avalanche + 4x1.82 GHz Blizzard)",
+   "gpu": "Apple GPU (5-core graphics)",
+   "os": "iOS 15, upgradable to iOS 27.2",
+   "ram_options_gb": [
+    6
+   ],
+   "storage_options_gb": [
+    128,
+    256,
+    512,
+    1024
+   ],
+   "memory_variants": [
+    {
+     "storage_gb": 128,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 1024,
+     "ram_gb": 6
+    }
+   ],
+   "memory_raw": "128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM, 1TB 6GB RAM",
+   "battery_mah": 4352,
+   "battery_raw": "Li-Ion 4352 mAh (16.75 Wh)",
+   "charging": "Wired, PD2.0, 50% in 30 min 15W wireless (MagSafe) 15W wireless (Qi2) - requires iOS 17.2 update",
+   "main_camera": "12 MP, f/1.5, 26mm (wide), 1/1.7\", 1.9µm, dual pixel PDAF, sensor-shift OIS 12 MP, f/2.8, 77mm (telephoto), PDAF, 1/3.4\", 1.0µm, OIS, 3x optical zoom 12 MP, f/1.8, 13mm, 120˚ (ultrawide), 1/3.4\", 1.0µm, PDAF TOF 3D LiDAR scanner (depth)",
+   "main_camera_setup": "Triple",
+   "selfie_camera": "12 MP, f/2.2, 23mm (wide), 1/3.6\", 1.0µm SL 3D, (depth/biometrics sensor)",
+   "weight_g": 240,
+   "weight_raw": "240 g (8.47 oz)",
+   "dimensions": "160.8 x 78.1 x 7.7 mm (6.33 x 3.07 x 0.30 in)",
+   "prices": [
+    {
+     "storage_gb": 128,
+     "ram_gb": 6,
+     "price_usd": 1099
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 6,
+     "price_usd": 1199
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 6,
+     "price_usd": 1399
+    },
+    {
+     "storage_gb": 1024,
+     "ram_gb": 6,
+     "price_usd": 1599
+    }
+   ],
+   "prices_note": "US launch prices (Sep 2021): $1,099 (128GB), $1,199 (256GB), $1,399 (512GB), $1,599 (1TB).",
+   "price_source_url": "https://swappa.com/blog/how-much-does-an-iphone-13-cost/",
+   "gsmarena_price_listed": "$ 448.46 / £ 357.75 / € 416.99",
+   "review": {
+    "source": "GSMArena",
+    "url": "https://www.gsmarena.com/apple_iphone_13_pro_max-review-2326.php",
+    "summary": "Not just the best iPhone ever, but also the one with the 'biggest camera update ever' - that would be this year's iPhone 13 Pro, which we have here in Max size. Joining those larger and better cameras, we have a high refresh rate display, more battery, the mandatory chipset upgrade - the 13 Pro Max ticks all the boxes for improving everything that's important. We're here to see by just how much."
+   },
+   "specs_source_url": "https://www.gsmarena.com/apple_iphone_13_pro_max-11089.php",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "apple_iphone_14_pro_max-11773",
+   "slug": "apple_iphone_14_pro_max-11773",
+   "brand": "Apple",
+   "name": "Apple iPhone 14 Pro Max",
+   "release": {
+    "announced": "2022, September 07",
+    "released": "Available. Released 2022, September 16",
+    "release_year": 2022,
+    "release_month": "September"
+   },
+   "image": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-14-pro-max-.jpg",
+   "display": {
+    "size_inches": 6.7,
+    "size_raw": "6.7 inches, 110.2 cm2 (~88.3% screen-to-body ratio)",
+    "type": "LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (HBM)",
+    "refresh_rate_hz": 120,
+    "resolution": "1290 x 2796 pixels, 19.5:9 ratio (~460 ppi density)",
+    "protection": "Ceramic Shield glass"
+   },
+   "chipset": "Apple A16 Bionic (4 nm)",
+   "cpu": "Hexa-core (2x3.46 GHz Everest + 4x2.02 GHz Sawtooth)",
+   "gpu": "Apple GPU (5-core graphics)",
+   "os": "iOS 16, upgradable to iOS 27.2",
+   "ram_options_gb": [
+    6
+   ],
+   "storage_options_gb": [
+    128,
+    256,
+    512,
+    1024
+   ],
+   "memory_variants": [
+    {
+     "storage_gb": 128,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 1024,
+     "ram_gb": 6
+    }
+   ],
+   "memory_raw": "128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM, 1TB 6GB RAM",
+   "battery_mah": 4323,
+   "battery_raw": "Li-Ion 4323 mAh (16.68 Wh)",
+   "charging": "Wired, PD2.0, 50% in 30 min 15W wireless (MagSafe) 15W wireless (Qi2) - requires iOS 17.2 update",
+   "main_camera": "48 MP, f/1.8, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS 12 MP, f/2.8, 77mm (telephoto), 1/3.5\", 1.0µm, PDAF, OIS, 3x optical zoom 12 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\", 1.4µm, dual pixel PDAF TOF 3D LiDAR scanner (depth)",
+   "main_camera_setup": "Triple",
+   "selfie_camera": "12 MP, f/1.9, 23mm (wide), 1/3.6\", 1.0µm, PDAF, OIS SL 3D, (depth/biometrics sensor)",
+   "weight_g": 240,
+   "weight_raw": "240 g (8.47 oz)",
+   "dimensions": "160.7 x 77.6 x 7.9 mm (6.33 x 3.06 x 0.31 in)",
+   "prices": [
+    {
+     "storage_gb": 128,
+     "ram_gb": 6,
+     "price_usd": 1099
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 6,
+     "price_usd": 1199
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 6,
+     "price_usd": 1399
+    },
+    {
+     "storage_gb": 1024,
+     "ram_gb": 6,
+     "price_usd": 1599
+    }
+   ],
+   "prices_note": "US launch prices (Sep 2022): $1,099 (128GB), $1,199 (256GB), $1,399 (512GB), $1,599 (1TB).",
+   "price_source_url": "https://macmyths.com/iphone-14-pro-and-pro-max-price-specs-notch-and-new-always-on-display/",
+   "gsmarena_price_listed": "$ 380.00 / £ 430.00 / € 424.99",
+   "review": {
+    "source": "GSMArena",
+    "url": "https://www.gsmarena.com/apple_iphone_14_pro_max-review-2482.php",
+    "summary": "The best iPhone ever, version 2022, size XL - we have the iPhone 14 Pro Max. The list of novelties this year includes the notch morphing into a pill, the introduction of an Always-On display, and an all-new primary camera - and while you can get all of that on the 14 Pro, the extra screen estate and longevity coupled with the Max's 'ultimate' status mean it has a market niche of its own."
+   },
+   "specs_source_url": "https://www.gsmarena.com/apple_iphone_14_pro_max-11773.php",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "apple_iphone_12-10509",
+   "slug": "apple_iphone_12-10509",
+   "brand": "Apple",
+   "name": "Apple iPhone 12",
+   "release": {
+    "announced": "2020, October 13",
+    "released": "Available. Released 2020, October 23",
+    "release_year": 2020,
+    "release_month": "October"
+   },
+   "image": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-12.jpg",
+   "display": {
+    "size_inches": 6.1,
+    "size_raw": "6.1 inches, 90.2 cm2 (~86.0% screen-to-body ratio)",
+    "type": "Super Retina XDR OLED, HDR10, Dolby Vision, 625 nits (HBM), 1200 nits (peak)",
+    "refresh_rate_hz": null,
+    "resolution": "1170 x 2532 pixels, 19.5:9 ratio (~460 ppi density)",
+    "protection": "Ceramic Shield glass"
+   },
+   "chipset": "Apple A14 Bionic (5 nm)",
+   "cpu": "Hexa-core (2x3.1 GHz Firestorm + 4x1.8 GHz Icestorm)",
+   "gpu": "Apple GPU (4-core graphics)",
+   "os": "iOS 14.1, upgradable to iOS 27.2",
+   "ram_options_gb": [
+    4
+   ],
+   "storage_options_gb": [
+    64,
+    128,
+    256
+   ],
+   "memory_variants": [
+    {
+     "storage_gb": 64,
+     "ram_gb": 4
+    },
+    {
+     "storage_gb": 128,
+     "ram_gb": 4
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 4
+    }
+   ],
+   "memory_raw": "64GB 4GB RAM, 128GB 4GB RAM, 256GB 4GB RAM",
+   "battery_mah": 2815,
+   "battery_raw": "Li-Ion 2815 mAh (10.78 Wh)",
+   "charging": "Wired, PD2.0, 50% in 30 min 15W wireless (MagSafe) 15W wireless (Qi2) - requires iOS 17.4 update",
+   "main_camera": "12 MP, f/1.6, 26mm (wide), 1.4µm, dual pixel PDAF, OIS 12 MP, f/2.4, 13mm, 120˚ (ultrawide), 1/3.6\"",
+   "main_camera_setup": "Dual",
+   "selfie_camera": "12 MP, f/2.2, 23mm (wide), 1/3.6\", 1.0µm SL 3D, (depth/biometrics sensor)",
+   "weight_g": 164,
+   "weight_raw": "164 g (5.78 oz)",
+   "dimensions": "146.7 x 71.5 x 7.4 mm (5.78 x 2.81 x 0.29 in)",
+   "prices": [
+    {
+     "storage_gb": 64,
+     "ram_gb": 4,
+     "price_usd": 799
+    },
+    {
+     "storage_gb": 128,
+     "ram_gb": 4,
+     "price_usd": 849
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 4,
+     "price_usd": 949
+    }
+   ],
+   "prices_note": "US launch prices (Oct 2020): $799 (64GB), $849 (128GB), $949 (256GB) on AT&T/Verizon; $30 more SIM-free/unlocked.",
+   "price_source_url": "https://www.whistleout.com/CellPhones/Guides/iphone-12-release-date-prices",
+   "gsmarena_price_listed": "$ 185.00 / £ 169.00 / € 183.29",
+   "review": {
+    "source": "GSMArena",
+    "url": "https://www.gsmarena.com/apple_iphone_12-review-2187.php",
+    "summary": "Blast Past Fast. It's an apt tagline with Apple skipping the S models and going straight to the iPhone 12 from the already fast iPhone 11."
+   },
+   "specs_source_url": "https://www.gsmarena.com/apple_iphone_12-10509.php",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "samsung_galaxy_s24+-12772",
+   "slug": "samsung_galaxy_s24+-12772",
+   "brand": "Samsung",
+   "name": "Samsung Galaxy S24+",
+   "release": {
+    "announced": "2024, January 17",
+    "released": "Available. Released 2024, January 24",
+    "release_year": 2024,
+    "release_month": "January"
+   },
+   "image": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s24-plus-5g-sm-s926.jpg",
+   "display": {
+    "size_inches": 6.7,
+    "size_raw": "6.7 inches, 110.2 cm2 (~91.6% screen-to-body ratio)",
+    "type": "Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak)",
+    "refresh_rate_hz": 120,
+    "resolution": "1440 x 3120 pixels, 19.5:9 ratio (~513 ppi density)",
+    "protection": "Corning Gorilla Glass Victus 2"
+   },
+   "chipset": "Qualcomm SM8650-AC Snapdragon 8 Gen 3 (4 nm) - USA/Canada/China Exynos 2400 (4 nm) - International",
+   "cpu": "8-core (1x3.39GHz Cortex-X4 & 3x3.1GHz Cortex-A720 & 2x2.9GHz Cortex-A720 & 2x2.2GHz Cortex-A520) 10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520)",
+   "gpu": "Adreno 750 (1 GHz) - USA/Canada/China Xclipse 940 - International",
+   "os": "Android 14, upgradable to Android 17, up to 7 major OS updates, One UI 9",
+   "ram_options_gb": [
+    12
+   ],
+   "storage_options_gb": [
+    256,
+    512
+   ],
+   "memory_variants": [
+    {
+     "storage_gb": 256,
+     "ram_gb": 12
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 12
+    }
+   ],
+   "memory_raw": "256GB 12GB RAM, 512GB 12GB RAM",
+   "battery_mah": 4900,
+   "battery_raw": "Li-Ion 4900 mAh",
+   "charging": "45W wired, PD3.0, 65% in 30 min 15W wireless (Qi) 4.5W reverse wireless",
+   "main_camera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS 10 MP, f/2.4, 67mm (telephoto), 1/3.94\", 1.0µm, PDAF, OIS, 3x optical zoom 12 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\" 1.4µm, Super Steady video",
+   "main_camera_setup": "Triple",
+   "selfie_camera": "12 MP, f/2.2, 26mm (wide), 1/3.2\", 1.12µm, dual pixel PDAF",
+   "weight_g": 196,
+   "weight_raw": "196 g or 197 g (6.91 oz)",
+   "dimensions": "158.5 x 75.9 x 7.7 mm (6.24 x 2.99 x 0.30 in)",
+   "prices": [
+    {
+     "storage_gb": 256,
+     "ram_gb": 12,
+     "price_usd": 999.99
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 12,
+     "price_usd": 1119.99
+    }
+   ],
+   "prices_note": "US launch prices (Jan 2024): $999.99 (256GB), $1,119.99 (512GB).",
+   "price_source_url": "https://techfare.com/phones/Samsung-Galaxy-S24-plus",
+   "gsmarena_price_listed": "$ 390.55 / £ 374.77 / € 433.84",
+   "review": {
+    "source": "GSMArena",
+    "url": "https://www.gsmarena.com/samsung_galaxy_s24_plus-review-2664.php",
+    "summary": "The Galaxy S Plus is probably the least popular device of the Galaxy S trio, but it has its fans. It caters to those who want a bigger Galaxy S screen and don't want to overpay for Ultra features they will not use."
+   },
+   "specs_source_url": "https://www.gsmarena.com/samsung_galaxy_s24+-12772.php",
+   "verified_at": "2026-12-03"
+  }
+ ]
+}

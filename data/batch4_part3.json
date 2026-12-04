@@ -1,0 +1,289 @@
+{
+ "phones": [
+  {
+   "id": "oneplus_open-12619",
+   "slug": "oneplus_open-12619",
+   "brand": "OnePlus",
+   "name": "OnePlus Open",
+   "release": {
+    "announced": "2023, October 19",
+    "released": "Available. Released 2023, October 26",
+    "release_year": 2023,
+    "release_month": "October"
+   },
+   "image": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-open-10.jpg",
+   "display": {
+    "size_inches": 7.82,
+    "size_raw": "7.82 inches, 196.7 cm 2 (~89.6% screen-to-body ratio); Cover display: LTPO3 Super Fluid OLED, 120Hz, Dolby Vision, 2800 nits (peak), 6.31 inches, 1116 x 2484 pixels, 431 ppi, Ceramic Guard",
+    "type": "Foldable LTPO3 Flexi-fluid AMOLED, 1B colors, Dolby Vision, 120Hz, 2800 nits (peak)",
+    "refresh_rate_hz": 120,
+    "resolution": "2268 x 2440 pixels (~426 ppi density)",
+    "protection": null
+   },
+   "chipset": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm)",
+   "cpu": "Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+   "gpu": "Adreno 740",
+   "os": "Android 13, upgradable to Android 16, OxygenOS 16",
+   "ram_options_gb": [
+    16
+   ],
+   "storage_options_gb": [
+    512,
+    1024
+   ],
+   "memory_variants": [
+    {
+     "storage_gb": 512,
+     "ram_gb": 16
+    },
+    {
+     "storage_gb": 1024,
+     "ram_gb": 16
+    }
+   ],
+   "memory_raw": "512GB 16GB RAM, 1TB 16GB RAM",
+   "battery_mah": 4805,
+   "battery_raw": "Li-Po 4805 mAh",
+   "charging": "67W wired, PD, 100% in 42 min Reverse wired",
+   "main_camera": "48 MP, f/1.7, 24mm (wide), 1/1.43\", 1.12µm, multi-directional PDAF, OIS 64 MP, f/2.6, 70mm (telephoto), 1/2.0\", 0.7µm, PDAF, OIS, 3x optical zoom 48 MP, f/2.2, 14mm, 114˚ (ultrawide), 1/2.0\", 0.8µm, PDAF",
+   "main_camera_setup": "Triple",
+   "selfie_camera": "20 MP, f/2.2, 20mm (ultrawide), 1/4.0\", 0.7µm Cover camera: 32 MP, f/2.4, 22mm (ultrawide), 1/3.14\", 0.7µm",
+   "weight_g": 245,
+   "weight_raw": "239 g or 245 g (8.43 oz)",
+   "dimensions": "Unfolded: 153.4 x 143.1 x 5.8 mm Folded: 153.4 x 73.3 x 11.7 mm",
+   "prices": [
+    {
+     "storage_gb": 512,
+     "ram_gb": 16,
+     "price_usd": 1699.99
+    }
+   ],
+   "prices_note": "US launch price for 512GB/16GB only ($1,699.99, Oct 2023). 1TB Apex Edition launched Aug 2024 at $1,899.99, not a launch tier.",
+   "price_source_url": "https://www.droid-life.com/2023/10/19/oneplus-open-official-at-1699-as-the-ultimate-high-end-foldable/",
+   "gsmarena_price_listed": "$ 949.95 / € 920.06",
+   "review": {
+    "source": "GSMArena",
+    "url": "https://www.gsmarena.com/oneplus_open-review-2627.php",
+    "summary": "OnePlus Open - the company's first foldable smartphone is here. The Open introduces one incredibly clean design, two superb Dolby Vision OLED screens and three Hasselblad-enhanced cameras on the back."
+   },
+   "specs_source_url": "https://www.gsmarena.com/oneplus_open-12619.php",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "oneplus_nord_4-13200",
+   "slug": "oneplus_nord_4-13200",
+   "brand": "OnePlus",
+   "name": "OnePlus Nord 4",
+   "release": {
+    "announced": "2024, July 16",
+    "released": "Available. Released 2024, August 08",
+    "release_year": 2024,
+    "release_month": "July"
+   },
+   "image": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord4.jpg",
+   "display": {
+    "size_inches": 6.74,
+    "size_raw": "6.74 inches, 109.7 cm 2 (~90.0% screen-to-body ratio)",
+    "type": "Fluid AMOLED, 1B colors, 120Hz, HDR10+, 2150 nits (peak)",
+    "refresh_rate_hz": 120,
+    "resolution": "1240 x 2772 pixels, 20:9 ratio (~450 ppi density)",
+    "protection": null
+   },
+   "chipset": "Qualcomm SM7675 Snapdragon 7+ Gen 3 (4 nm)",
+   "cpu": "Octa-core (1x2.8 GHz Cortex-X4 & 4x2.6 GHz Cortex-A720 & 3x1.9 GHz Cortex-A520)",
+   "gpu": "Adreno 732",
+   "os": "Android 14, up to 4 major OS updates, OxygenOS 15",
+   "ram_options_gb": [
+    8,
+    12,
+    16
+   ],
+   "storage_options_gb": [
+    128,
+    256,
+    512
+   ],
+   "memory_variants": [
+    {
+     "storage_gb": 128,
+     "ram_gb": 8
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 8
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 12
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 16
+    }
+   ],
+   "memory_raw": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM",
+   "battery_mah": 5500,
+   "battery_raw": "5500 mAh",
+   "charging": "100W wired, PPS, 100% in 28 min",
+   "main_camera": "50 MP, f/1.8, 25mm (wide), 1/1.95\", 0.8µm, PDAF, OIS 8 MP, f/2.2, 112˚ (ultrawide), 1/4.0\", 1.12µm",
+   "main_camera_setup": "Dual",
+   "selfie_camera": "16 MP, f/2.4, 24mm (wide), 1.0µm",
+   "weight_g": 200,
+   "weight_raw": "199.5 g (7.05 oz)",
+   "dimensions": "162.6 x 75 x 8 mm (6.40 x 2.95 x 0.31 in)",
+   "prices": [],
+   "prices_note": "Not officially sold in the US; no verified USD launch price.",
+   "price_source_url": null,
+   "gsmarena_price_listed": "€ 649.00",
+   "review": {
+    "source": "GSMArena",
+    "url": "https://www.gsmarena.com/oneplus_nord_4-review-2724.php",
+    "summary": "After OnePlus started appealing more to the premium market, the need for a separate mid-range lineup grew. Now, we are in the fourth generation of Nord phones, which maintain a relatively competitive price point, while offering most of what OnePlus is known for - speedy charging, competitive performance and fluent, feature-rich software."
+   },
+   "specs_source_url": "https://www.gsmarena.com/oneplus_nord_4-13200.php",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "xiaomi_15t_pro_5g-14178",
+   "slug": "xiaomi_15t_pro_5g-14178",
+   "brand": "Xiaomi",
+   "name": "Xiaomi 15T Pro",
+   "release": {
+    "announced": "2025, September 24",
+    "released": "Available. Released 2025, September 24",
+    "release_year": 2025,
+    "release_month": "September"
+   },
+   "image": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15t-pro.jpg",
+   "display": {
+    "size_inches": 6.83,
+    "size_raw": "6.83 inches, 114.5 cm 2 (~90.4% screen-to-body ratio)",
+    "type": "AMOLED, 68B colors, 144Hz, 3840Hz PWM, Dolby Vision, HDR10+, 3200 nits (peak)",
+    "refresh_rate_hz": 144,
+    "resolution": "1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density)",
+    "protection": "Corning Gorilla Glass 7i"
+   },
+   "chipset": "Mediatek Dimensity 9400+ (3 nm)",
+   "cpu": "Octa-core (1x3.73 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+   "gpu": "Immortalis-G925",
+   "os": "Android 15, upgradable to Android 17, HyperOS 3",
+   "ram_options_gb": [
+    12
+   ],
+   "storage_options_gb": [
+    256,
+    512,
+    1024
+   ],
+   "memory_variants": [
+    {
+     "storage_gb": 256,
+     "ram_gb": 12
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 12
+    },
+    {
+     "storage_gb": 1024,
+     "ram_gb": 12
+    }
+   ],
+   "memory_raw": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM",
+   "battery_mah": 5500,
+   "battery_raw": "5500 mAh",
+   "charging": "90W wired, PD3.0, QC4, 100% in 36 min 50W wireless, 100% in 56 min",
+   "main_camera": "50 MP, f/1.6, 23mm (wide), 1/1.31\", 1.2µm, multi-directional PDAF, OIS 50 MP, f/3.0, 115mm (periscope telephoto), 1/2.76\", 0.64µm, PDAF (10cm - ∞), OIS, 5x optical zoom 12 MP, f/2.2, 15mm, 120˚ (ultrawide), 1/3.06\", 1.12µm",
+   "main_camera_setup": "Triple",
+   "selfie_camera": "32 MP, f/2.2, 21mm (wide), 1/3.44\", 0.64µm",
+   "weight_g": 210,
+   "weight_raw": "210 g (7.41 oz)",
+   "dimensions": "162.7 x 77.9 x 8 mm (6.41 x 3.07 x 0.31 in)",
+   "prices": [],
+   "prices_note": "Not officially sold in the US; no verified USD launch price.",
+   "price_source_url": null,
+   "gsmarena_price_listed": "£ 590.59 / € 454.90",
+   "review": {
+    "source": "GSMArena",
+    "url": "https://www.gsmarena.com/xiaomi_15t_pro-review-2888.php",
+    "summary": "The Xiaomi 15T series is here - the latest installments in the popular flagship-killer series bring classic designs, premium screens, cutting-edge performance, Leica cameras, and large batteries. Today we will explore the Xiaomi 15T Pro - a smartphone that, at least on paper, strikes a great balance between photography and gaming."
+   },
+   "specs_source_url": "https://www.gsmarena.com/xiaomi_15t_pro_5g-14178.php",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "xiaomi_redmi_note_14_5g_(global)-13615",
+   "slug": "xiaomi_redmi_note_14_5g_(global)-13615",
+   "brand": "Xiaomi",
+   "name": "Xiaomi Redmi Note 14 5G",
+   "release": {
+    "announced": "2025, January 10",
+    "released": "Available. Released 2025, January 16",
+    "release_year": 2025,
+    "release_month": "January"
+   },
+   "image": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-14-5g-gl.jpg",
+   "display": {
+    "size_inches": 6.67,
+    "size_raw": "6.67 inches, 107.4 cm 2 (~87.4% screen-to-body ratio)",
+    "type": "AMOLED, 120Hz, 960Hz PWM, HDR10+, 1200 nits (HBM), 2100 nits (peak)",
+    "refresh_rate_hz": 120,
+    "resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+    "protection": "Corning Gorilla Glass 5"
+   },
+   "chipset": "Mediatek Dimensity 7025 Ultra (6 nm)",
+   "cpu": "Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+   "gpu": "IMG BXM-8-256",
+   "os": "Android 14, up to 2 major OS updates, HyperOS",
+   "ram_options_gb": [
+    6,
+    8,
+    12
+   ],
+   "storage_options_gb": [
+    128,
+    256,
+    512
+   ],
+   "memory_variants": [
+    {
+     "storage_gb": 128,
+     "ram_gb": 6
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 8
+    },
+    {
+     "storage_gb": 256,
+     "ram_gb": 12
+    },
+    {
+     "storage_gb": 512,
+     "ram_gb": 12
+    }
+   ],
+   "memory_raw": "128GB 6GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+   "battery_mah": 5110,
+   "battery_raw": "5110 mAh",
+   "charging": "45W wired",
+   "main_camera": "108 MP, f/1.7, 24mm (wide), 1/1.67\", 0.64µm, PDAF, OIS 8 MP, f/2.2, 16mm (ultrawide), 1/4.4\", 1.0µm 2 MP (macro)",
+   "main_camera_setup": "Triple",
+   "selfie_camera": "20 MP, f/2.2, 21mm (wide), 1/4.0\", 0.7µm",
+   "weight_g": 190,
+   "weight_raw": "190 g (6.70 oz)",
+   "dimensions": "162.4 x 75.7 x 8 mm (6.39 x 2.98 x 0.31 in)",
+   "prices": [],
+   "prices_note": "Not officially sold in the US; no verified USD launch price.",
+   "price_source_url": null,
+   "gsmarena_price_listed": "£ 193.79 / € 269.79",
+   "review": {
+    "source": "GSMArena",
+    "url": "https://www.gsmarena.com/xiaomi_redmi_note_14_5g-review-2797.php",
+    "summary": "When on a budget, a Redmi Note is usually the first phone most people would consider. And this fully applies to the Redmi Note 14 5G, which is shaping up to be one of the hottest offers priced around €300."
+   },
+   "specs_source_url": "https://www.gsmarena.com/xiaomi_redmi_note_14_5g_(global)-13615.php",
+   "verified_at": "2026-12-03"
+  }
+ ]
+}
