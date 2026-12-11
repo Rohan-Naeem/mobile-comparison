@@ -15,10 +15,10 @@ Compare phones side by side: 2 or 3 mobiles, real specs, images, prices by stora
 - iPhone 17 Pro vs iPhone 16 Pro — 4,400/mo, KD 15%
 
 ## Data
-- `data/phones.json` — 170 phones, 13 brands. Specs from GSMArena spec pages (17 Nov 2026), prices are US launch/list prices ONLY where verified, reviews are linked GSMArena reviews (no invented star rating).
+- `data/phones.json` — 190 phones, 13 brands. Specs from GSMArena spec pages (17 Nov 2026), prices are US launch/list prices ONLY where verified, reviews are linked GSMArena reviews (no invented star rating).
 - No free phone-spec API worked as a live source (see `data/DATA_SOURCES.md`): azharimm, FonoAPI and the Railway demo were dead; RapidAPI / MobileAPI.dev need a key. So the site does NOT call an API live — it builds static pages from the verified local dataset. That is also better for SEO and speed.
 - Images are hotlinked from GSMArena's CDN (`fdn2.gsmarena.com`) — download/self-host them for production.
-- Coverage is 170 phones, not every mobile ever made. Add phones by adding them to `data/phones.json` and re-running `build_site.py` (in the workspace, not in this repo).
+- Coverage is 190 phones, not every mobile ever made. Add phones by adding them to `data/phones.json` and re-running `build_site.py` (in the workspace, not in this repo).
 
 ## Files
 - `index.html` — homepage compare tool (2 or 3 phones, search)
